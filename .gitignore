@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+screenshots/
+*.db
+test/csv/book_detail_data.csv
+test/csv/book_title
+.idea/
